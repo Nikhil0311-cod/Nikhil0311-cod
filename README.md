@@ -4,13 +4,11 @@
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nikhil--sharan--m-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-sharan-m)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-learnnikhil123%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:learnnikhil123@gmail.com)
-&nbsp;
-[![Maatram](https://img.shields.io/badge/Maatram-8.1_MB_Rust_Studio-10B981?style=flat-square)](https://github.com/Nikhil0311-cod/maatram/releases/latest)
-&nbsp;
-[![Thodar](https://img.shields.io/badge/Thodar-Android_APK_v1.2.4-FF6F61?style=flat-square&logo=android&logoColor=white)](https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest)
+<a href="https://www.linkedin.com/in/nikhil-sharan-m"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;&nbsp;
+<a href="mailto:learnnikhil123@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="40" /></a>&nbsp;&nbsp;
+<a href="https://github.com/Nikhil0311-cod/maatram/releases/latest"><img src="./assets/btn-maatram.svg" alt="Maatram" height="40" /></a>&nbsp;&nbsp;
+<a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest"><img src="./assets/btn-thodar.svg" alt="Thodar" height="40" /></a>&nbsp;&nbsp;
+<a href="https://thuliyam.demonstrate.website"><img src="./assets/btn-thuliyam.svg" alt="Thuliyam" height="40" /></a>
 
 </div>
 
@@ -20,9 +18,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="3D Contribution City" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil0311-cod/Nikhil0311-cod/main/profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nikhil0311-cod/Nikhil0311-cod/main/profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution City" src="https://raw.githubusercontent.com/Nikhil0311-cod/Nikhil0311-cod/main/profile-3d-contrib/profile-night-green.svg" width="100%" />
   </picture>
 </div>
 
