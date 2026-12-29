@@ -8,7 +8,7 @@
 <a href="mailto:learnnikhil123@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="40" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Nikhil0311-cod/maatram/releases/latest"><img src="./assets/btn-maatram.svg" alt="Maatram" height="40" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest"><img src="./assets/btn-thodar.svg" alt="Thodar" height="40" /></a>&nbsp;&nbsp;
-<a href="https://thuliyam.demonstrate.website"><img src="./assets/btn-thuliyam.svg" alt="Thuliyam" height="40" /></a>
+<a href="https://github.com/Nikhil0311-cod/Neram-Releases/releases/latest"><img src="./assets/btn-neram.svg" alt="Neram" height="40" /></a>
 
 </div>
 
@@ -73,10 +73,10 @@ Real-time shader refraction, private on-device curation, hybrid **ONNX + Gemini 
 
 | App | What I Built | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **நேரம் / Neram** | Flux-style depth & Liquid Glass clock live wallpaper for Android | `Kotlin` `Shaders` | [APK v1.0](https://github.com/Nikhil0311-cod/Neram-Releases/releases/latest) |
-| **துளியம் / Thuliyam** | 5 draggable **Qiskit Aer** quantum labs built so even an 8th grader gets it | `Python` `Flask` `Qiskit` | [Live Demo](https://thuliyam.demonstrate.website) · MIT |
-| **பதிவு / Pathivu** | Multi-tier campus OD portal running **24/7 on Cloudflare's $0 free tier** | `Workers` `D1` `PWA` | [Repo](https://github.com/Nikhil0311-cod/Pathivu) · MIT |
-| **முறை / Murai** | Offline-first interactive physics lab for Android tablets, foldables & phones | `Kotlin` `Compose` | [Repo](https://github.com/Nikhil0311-cod/MURAI) · MIT |
+| **நேரம் / Neram** | Flux-style depth & Liquid Glass clock live wallpaper for Android | `Kotlin` `Shaders` | <a href="https://github.com/Nikhil0311-cod/Neram-Releases/releases/latest"><img src="https://img.shields.io/badge/APK_v1.0-0EA5E9?style=flat-square&logo=android&logoColor=white" alt="Neram APK" /></a> |
+| **துளியம் / Thuliyam** | 5 draggable **Qiskit Aer** quantum labs built so even an 8th grader gets it | `Python` `Flask` `Qiskit` | <a href="https://thuliyam.demonstrate.website"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Thuliyam Live Demo" /></a> <a href="https://github.com/Nikhil0311-cod/thuliyam"><img src="https://img.shields.io/badge/MIT-10B981?style=flat-square&logo=github&logoColor=white" alt="Thuliyam MIT Repo" /></a> |
+| **பதிவு / Pathivu** | Multi-tier campus OD portal running **24/7 on Cloudflare's $0 free tier** | `Workers` `D1` `PWA` | <a href="https://github.com/Nikhil0311-cod/Pathivu"><img src="https://img.shields.io/badge/Repo-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Pathivu Repo" /></a> <img src="https://img.shields.io/badge/MIT-10B981?style=flat-square" alt="MIT" /> |
+| **முறை / Murai** | Offline-first interactive physics lab for Android tablets, foldables & phones | `Kotlin` `Compose` | <a href="https://github.com/Nikhil0311-cod/MURAI"><img src="https://img.shields.io/badge/Repo-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="MURAI Repo" /></a> <img src="https://img.shields.io/badge/MIT-10B981?style=flat-square" alt="MIT" /> |
 
 ---
 
