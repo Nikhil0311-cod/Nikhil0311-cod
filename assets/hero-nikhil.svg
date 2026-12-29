@@ -70,8 +70,8 @@
     <text x="722" y="102" font-size="22" font-weight="800" fill="#f8fafc">06</text>
     <text x="760" y="101" font-size="13.5" fill="#94a3b8">shipped apps</text>
 
-    <text x="722" y="138" font-size="22" font-weight="800" fill="#34d399">8.1 MB</text>
-    <text x="802" y="137" font-size="13.5" fill="#94a3b8">Rust studio</text>
+    <text x="722" y="138" font-size="22" font-weight="800" fill="#34d399">100%</text>
+    <text x="794" y="137" font-size="13.5" fill="#94a3b8">offline-first</text>
 
     <text x="722" y="174" font-size="22" font-weight="800" fill="#38bdf8">48h</text>
     <text x="772" y="173" font-size="13.5" fill="#94a3b8">issue fix SLA</text>
