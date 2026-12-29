@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0e14" />
+      <stop offset="55%" stop-color="#0d131c" />
+      <stop offset="100%" stop-color="#0a1618" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="12%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.11" />
+    </pattern>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="accentText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#99f6e4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="1" y="1" width="958" height="218" rx="18" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.2" />
+  <rect x="1" y="1" width="958" height="218" rx="18" fill="url(#grid)" />
+  <rect x="1" y="1" width="958" height="218" rx="18" fill="url(#glow1)" />
+  <rect x="1" y="1" width="958" height="218" rx="18" fill="url(#glow2)" />
+
+  <!-- Top Eyebrow -->
+  <circle cx="48" cy="44" r="4.5" fill="#10b981" />
+  <circle cx="48" cy="44" r="8.5" fill="#10b981" fill-opacity="0.18" />
+  <text x="64" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#6ee7b7">ACTIVE · CHENNAI, INDIA</text>
+
+  <!-- Main Name & Tagline -->
+  <text x="44" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2" fill="url(#accentText)">Nikhil Sharan</text>
+  <text x="46" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#94a3b8">Indie Systems &amp; UI Builder — fast, offline-first software that feels good.</text>
+
+  <!-- Stack Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="46" y="160" width="58" height="28" rx="7" fill="#131c27" stroke="#2d3b4f" stroke-width="1" />
+    <text x="75" y="178" text-anchor="middle" fill="#cbd5e1">Rust</text>
+
+    <rect x="112" y="160" width="72" height="28" rx="7" fill="#131c27" stroke="#2d3b4f" stroke-width="1" />
+    <text x="148" y="178" text-anchor="middle" fill="#cbd5e1">Kotlin</text>
+
+    <rect x="192" y="160" width="66" height="28" rx="7" fill="#131c27" stroke="#2d3b4f" stroke-width="1" />
+    <text x="225" y="178" text-anchor="middle" fill="#cbd5e1">ONNX</text>
+
+    <rect x="266" y="160" width="102" height="28" rx="7" fill="#131c27" stroke="#2d3b4f" stroke-width="1" />
+    <text x="317" y="178" text-anchor="middle" fill="#cbd5e1">Qiskit Aer</text>
+
+    <rect x="376" y="160" width="114" height="28" rx="7" fill="#131c27" stroke="#2d3b4f" stroke-width="1" />
+    <text x="433" y="178" text-anchor="middle" fill="#cbd5e1">Cloudflare D1</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="690" y1="36" x2="690" y2="186" stroke="#1e293b" stroke-width="1.2" />
+
+  <!-- Right Craft Telemetry (No vanity 0-follower stats) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="722" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#64748b">CRAFT TELEMETRY</text>
+
+    <text x="722" y="102" font-size="22" font-weight="800" fill="#f8fafc">06</text>
+    <text x="760" y="101" font-size="13.5" fill="#94a3b8">shipped apps</text>
+
+    <text x="722" y="138" font-size="22" font-weight="800" fill="#34d399">8.1 MB</text>
+    <text x="802" y="137" font-size="13.5" fill="#94a3b8">Rust studio</text>
+
+    <text x="722" y="174" font-size="22" font-weight="800" fill="#38bdf8">48h</text>
+    <text x="772" y="173" font-size="13.5" fill="#94a3b8">issue fix SLA</text>
+  </g>
+</svg>
