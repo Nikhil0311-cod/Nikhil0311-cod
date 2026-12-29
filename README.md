@@ -35,7 +35,7 @@ Convert, inline-edit, compress, scrub & organize PDFs, docs, slides, spreadsheet
 
 <p>
   <img src="https://raw.githubusercontent.com/Nikhil0311-cod/maatram/main/assets/maatram-dark.jpg" width="49%" alt="Maatram Dark Mode" />
-  <img src="https://raw.githubusercontent.com/Nikhil0311-cod/maatram/main/assets/beta-sanitize-dark.jpg" width="49%" alt="Maatram Sanitize & Hygiene" />
+  <img src="https://raw.githubusercontent.com/Nikhil0311-cod/maatram/main/assets/maatram-light.jpg" width="49%" alt="Maatram Light Mode" />
 </p>
 
 **[Download Beta →](https://github.com/Nikhil0311-cod/maatram/releases/latest)** &nbsp;·&nbsp; [Repository](https://github.com/Nikhil0311-cod/maatram) &nbsp;·&nbsp; `Rust` `PDFium` `Windows / Linux`
