@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="40" viewBox="0 0 128 40">
+  <rect x="0.75" y="0.75" width="126.5" height="38.5" rx="10" fill="#101824" stroke="#1d4d42" stroke-width="1.2" />
+  <g transform="translate(16, 10)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 1.5l7.5 4.2v8.6L10 18.5l-7.5-4.2V5.7L10 1.5z" />
+    <path d="M10 18.5V10" />
+    <path d="M17.5 5.7L10 10 2.5 5.7" />
+  </g>
+  <text x="44" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#ecfdf5">Maatram</text>
+</svg>
