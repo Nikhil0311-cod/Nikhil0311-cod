@@ -36,7 +36,13 @@ Convert, inline-edit, compress, scrub & organize PDFs, docs, slides, spreadsheet
   <img src="https://raw.githubusercontent.com/Nikhil0311-cod/maatram/main/assets/maatram-light.jpg" width="49%" alt="Maatram Light Mode" />
 </p>
 
-**[Download Beta →](https://github.com/Nikhil0311-cod/maatram/releases/latest)** &nbsp;·&nbsp; [Repository](https://github.com/Nikhil0311-cod/maatram) &nbsp;·&nbsp; `Rust` `PDFium` `Windows / Linux`
+<p>
+  <a href="https://github.com/Nikhil0311-cod/maatram/releases/latest"><img src="https://img.shields.io/badge/Download_Beta-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="Download Maatram Beta" /></a>
+  <a href="https://github.com/Nikhil0311-cod/maatram"><img src="https://img.shields.io/badge/Repository-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Maatram Repository" /></a>
+  <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=18181B" alt="Rust" />
+  <img src="https://img.shields.io/badge/PDFium-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDFium" />
+  <img src="https://img.shields.io/badge/Windows_%2F_Linux-0078D4?style=for-the-badge&logo=linux&logoColor=white" alt="Windows and Linux" />
+</p>
 
 ---
 
@@ -52,7 +58,14 @@ Real-time shader refraction, private on-device curation, hybrid **ONNX + Gemini 
   <img src="https://raw.githubusercontent.com/Nikhil0311-cod/Thodar-releases/main/assets/screenshot-reader-menu.jpg" width="24%" alt="Thodar Reader Menu" />
 </p>
 
-**[Download APK v1.2.4 →](https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest)** &nbsp;·&nbsp; [Repository](https://github.com/Nikhil0311-cod/Thodar-releases) &nbsp;·&nbsp; `Kotlin` `ONNX` `Gemini API` `Android`
+<p>
+  <a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest"><img src="https://img.shields.io/badge/Download_APK_v1.2.4-FF6F61?style=for-the-badge&logo=android&logoColor=white" alt="Download Thodar APK" /></a>
+  <a href="https://github.com/Nikhil0311-cod/Thodar-releases"><img src="https://img.shields.io/badge/Repository-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Thodar Repository" /></a>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+</p>
 
 ---
 
@@ -69,7 +82,9 @@ Real-time shader refraction, private on-device curation, hybrid **ONNX + Gemini 
 
 ### Building Next
 
-**VISION ROBUST** *(Coming Soon)* — AI-based multi-classroom attendance & security (`OpenVINO SCRFD` · `ArcFace 512-D` · `MiniFASNet` · `ByteTrack` · HMAC-signed node sync).
+<img src="./assets/banner-vision-robust.svg" width="100%" alt="VISION ROBUST — AI-Based Multi-Classroom Attendance & Security Pipeline" />
+
+<br />
 
 <details>
 <summary>View architecture highlights</summary>
