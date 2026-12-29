@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="40" viewBox="0 0 132 40">
+  <rect x="0.75" y="0.75" width="130.5" height="38.5" rx="10" fill="#101824" stroke="#3c2f5c" stroke-width="1.2" />
+  <g transform="translate(16, 10)" fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="2.2" fill="#a78bfa" stroke="none" />
+    <ellipse cx="10" cy="10" rx="8.5" ry="3.8" transform="rotate(-35 10 10)" />
+    <ellipse cx="10" cy="10" rx="8.5" ry="3.8" transform="rotate(35 10 10)" />
+  </g>
+  <text x="44" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f5f3ff">Thuliyam</text>
+</svg>
