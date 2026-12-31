@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/nikhil-sharan-m"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;&nbsp;
 <a href="mailto:learnnikhil123@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="40" /></a>&nbsp;&nbsp;
-<a href="https://github.com/Nikhil0311-cod/maatram/releases/latest"><img src="./assets/btn-maatram.svg" alt="Maatram" height="40" /></a>&nbsp;&nbsp;
+<a href="https://apps.microsoft.com/detail/9N1KQ5TSTND9"><img src="./assets/btn-maatram.svg" alt="Maatram" height="40" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest"><img src="./assets/btn-thodar.svg" alt="Thodar" height="40" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Nikhil0311-cod/Neram-Releases/releases/latest"><img src="./assets/btn-neram.svg" alt="Neram" height="40" /></a>
 
@@ -37,7 +37,7 @@ Convert, inline-edit, compress, scrub & organize PDFs, docs, slides, spreadsheet
 </p>
 
 <p>
-  <a href="https://github.com/Nikhil0311-cod/maatram/releases/latest"><img src="https://img.shields.io/badge/Download_Beta-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="Download Maatram Beta" /></a>
+  <a href="https://apps.microsoft.com/detail/9N1KQ5TSTND9"><img src="https://img.shields.io/badge/Microsoft_Store-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Get Maatram on Microsoft Store" /></a>
   <a href="https://github.com/Nikhil0311-cod/maatram"><img src="https://img.shields.io/badge/Repository-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Maatram Repository" /></a>
   <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=18181B" alt="Rust" />
   <img src="https://img.shields.io/badge/PDFium-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDFium" />
