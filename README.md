@@ -21,7 +21,8 @@
   <a href="https://maatram.demonstrate.website/">Maatram</a> ·
   <a href="https://thodar.demonstrate.website/">Thodar</a> ·
   <a href="https://thuliyam.demonstrate.website/">Thuliyam</a> ·
-  <a href="https://www.linkedin.com/in/nikhil-sharan-m">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/nikhil-sharan-m">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@ThigazhStudio">YouTube</a>
 </p>
 
 ---
