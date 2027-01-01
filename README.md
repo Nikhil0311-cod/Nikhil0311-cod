@@ -6,11 +6,23 @@
 
 <a href="https://www.linkedin.com/in/nikhil-sharan-m"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;&nbsp;
 <a href="mailto:learnnikhil123@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="40" /></a>&nbsp;&nbsp;
-<a href="https://apps.microsoft.com/detail/9N1KQ5TSTND9"><img src="./assets/btn-maatram.svg" alt="Maatram" height="40" /></a>&nbsp;&nbsp;
+<a href="https://github.com/Nikhil0311-cod/maatram/releases/latest"><img src="./assets/btn-maatram.svg" alt="Maatram" height="40" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest"><img src="./assets/btn-thodar.svg" alt="Thodar" height="40" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Nikhil0311-cod/Neram-Releases/releases/latest"><img src="./assets/btn-neram.svg" alt="Neram" height="40" /></a>
 
 </div>
+
+<br />
+
+<p align="center">
+  <strong>Nikhil Sharan M</strong> — Embedded Systems, Edge AI &amp; Software Developer · Founder of <strong>Thigazh (திகழ்)</strong> · <em>Designed by human. Built with AI.</em><br />
+  <a href="https://nikhilsharan.demonstrate.website/">Portfolio</a> ·
+  <a href="https://thigazh.demonstrate.website/">Flagship Project Expo</a> ·
+  <a href="https://maatram.demonstrate.website/">Maatram</a> ·
+  <a href="https://thodar.demonstrate.website/">Thodar</a> ·
+  <a href="https://thuliyam.demonstrate.website/">Thuliyam</a> ·
+  <a href="https://www.linkedin.com/in/nikhil-sharan-m">LinkedIn</a>
+</p>
 
 ---
 
@@ -28,7 +40,7 @@
 
 ### மாற்றம் &nbsp;/&nbsp; Maatram
 
-**8.1 MB offline desktop studio built in Rust + PDFium.**  
+**Your all-in-one media app that's just 8.5 MB and built in Rust.**  
 Convert, inline-edit, compress, scrub & organize PDFs, docs, slides, spreadsheets, images, audio & video. No cloud uploads. No subscriptions. No ads.
 
 <p>
@@ -37,7 +49,8 @@ Convert, inline-edit, compress, scrub & organize PDFs, docs, slides, spreadsheet
 </p>
 
 <p>
-  <a href="https://apps.microsoft.com/detail/9N1KQ5TSTND9"><img src="https://img.shields.io/badge/Microsoft_Store-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Get Maatram on Microsoft Store" /></a>
+  <a href="https://maatram.demonstrate.website/"><img src="https://img.shields.io/badge/Website-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Maatram Website" /></a>
+  <a href="https://github.com/Nikhil0311-cod/maatram/releases/latest"><img src="https://img.shields.io/badge/Download_Beta-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="Download Maatram Beta" /></a>
   <a href="https://github.com/Nikhil0311-cod/maatram"><img src="https://img.shields.io/badge/Repository-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Maatram Repository" /></a>
   <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=18181B" alt="Rust" />
   <img src="https://img.shields.io/badge/PDFium-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDFium" />
@@ -59,6 +72,7 @@ Real-time shader refraction, private on-device curation, hybrid **ONNX + Gemini 
 </p>
 
 <p>
+  <a href="https://thodar.demonstrate.website/"><img src="https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Thodar Website" /></a>
   <a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest"><img src="https://img.shields.io/badge/Download_APK_v1.2.4-FF6F61?style=for-the-badge&logo=android&logoColor=white" alt="Download Thodar APK" /></a>
   <a href="https://github.com/Nikhil0311-cod/Thodar-releases"><img src="https://img.shields.io/badge/Repository-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Thodar Repository" /></a>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
